@@ -132,11 +132,11 @@ export default function Home() {
         </div>
 
         <a
-          href="#preview"
-          className="rounded-full px-5 py-3 text-sm font-semibold text-white"
-          style={{ backgroundColor: colors.text }}
+            href="/onboarding"
+            className="rounded-full px-5 py-3 text-sm font-semibold text-white"
+            style={{ backgroundColor: colors.text }}
         >
-          Try the demo
+        Get started
         </a>
       </nav>
 
@@ -175,12 +175,12 @@ export default function Home() {
           </p>
 
           <div className="mt-9 flex flex-wrap justify-center gap-4">
-            <a
-              href="#preview"
+          <a
+              href="/onboarding"
               className="flex items-center gap-2 rounded-full bg-[#C1D5AA] px-7 py-4 font-semibold text-[#263D30] transition hover:scale-105"
-            >
-              Find my path <ArrowUpRight size={19} />
-            </a>
+          >
+            Find my path <ArrowUpRight size={19} />
+          </a>
 
             <a
               href="#features"
