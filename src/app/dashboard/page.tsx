@@ -25,6 +25,7 @@ import type { Student, Theme } from "@/types/student";
 
 const navigation = [
   { name: "Overview", icon: LayoutDashboard },
+  { name: "Academic History", icon: BookOpen },
   { name: "Planner", icon: CalendarDays },
   { name: "Simulator", icon: GitBranch },
   { name: "Pilot AI", icon: Sparkles },
@@ -90,14 +91,13 @@ export default function Dashboard() {
             {navigation.map((item) => (
               <button
                 key={item.name}
-                onClick={() => setActive(item.name)}
-                className="flex shrink-0 items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium transition hover:opacity-75"
-                style={{
-                  backgroundColor:
-                    active === item.name
-                      ? colors.primary
-                      : "transparent",
-                }}
+                onClick={() => {
+                if (item.name === "Academic History") {
+                    router.push("/academics");
+                } else {
+                  setActive(item.name);
+                }
+               }}
               >
                 <item.icon size={19} />
                 {item.name}
