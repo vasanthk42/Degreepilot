@@ -61,3 +61,30 @@ Passionate about full-stack development, artificial intelligence, and building s
 
 GitHub: https://github.com/vasanthk42
 
+
+## Backend Implementation
+
+DegreePilot includes a Next.js backend with SQLite
+persistence and account-specific course management.
+
+### Security and Data Integrity
+
+- Salted password hashing using scrypt
+- Expiring and revocable authentication sessions
+- Server-side account authorization
+- Protection against cross-account CRUD operations
+- Input validation and database constraints
+- Duplicate course prevention
+
+### Automated Testing
+
+Run the backend and HTTP integration tests:
+
+    npm run test:backend
+    npm run test:backend:http
+
+See [Backend Documentation](docs/secure-backend.md)
+for the architecture, endpoints, and testing details.
+
+The backend is functional locally. Dashboard integration
+and production deployment are planned next steps.
